@@ -17,7 +17,7 @@ export default function AllOrders({
       {isloading && (
         <div className="flex min-h-50 items-center justify-center gap-3 text-violet-600">
           <LoaderCircle size={28} className="animate-spin" />
-          <span className="text-sm font-medium">Loading wishlist...</span>
+          <span className="text-sm font-medium">Loading Orders...</span>
         </div>
       )}
       {(!allOrders || allOrders.length === 0) && !isloading && (
