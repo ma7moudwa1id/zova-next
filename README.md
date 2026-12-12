@@ -26,7 +26,6 @@ The project focuses on building a complete front-end shopping experience, from d
 | TypeScript | Type safety |
 | Tailwind CSS 4 | Styling |
 | Redux Toolkit | Global state management |
-| TanStack Query | Server state management |
 | Axios | HTTP requests |
 | React Hook Form | Form handling |
 | Zod | Form validation |
