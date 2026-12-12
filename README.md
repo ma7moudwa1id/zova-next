@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zova — E-commerce Store
+
+Zova is an e-commerce web application built with Next.js. It brings together products from different categories in one place, with a clean shopping interface that makes browsing and exploring products straightforward.
+
+The project focuses on building a complete front-end shopping experience, from discovering products to managing a shopping cart and wishlist.
+
+**[Live Demo](https://zova-next-alpha.vercel.app)**
+
+## Features
+
+- **Product Browsing:** Explore products from different categories, including fashion, electronics, and more.
+- **Product Search:** Find products using the search interface.
+- **Categories & Brands:** Browse products through dedicated category and brand sections.
+- **Shopping Cart:** Access and manage your selected products.
+- **Wishlist:** Keep track of products you want to save.
+- **User Authentication:** Sign-in and account registration interfaces.
+- **Product Details:** View product information, pricing, ratings, and available options.
+- **Modern UI:** A clean interface with reusable components and interactive elements.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework |
+| React 19 | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS 4 | Styling |
+| Redux Toolkit | Global state management |
+| TanStack Query | Server state management |
+| Axios | HTTP requests |
+| React Hook Form | Form handling |
+| Zod | Form validation |
+| Motion | UI animations |
+| Swiper | Interactive sliders |
+| shadcn/ui & Base UI | UI components |
+| Lucide & Tabler Icons | Icons |
 
 ## Getting Started
 
-First, run the development server:
+To run the project locally, follow these steps.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ma7moudwa1id/zova-next.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd zova-next
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the application for production |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Project Status
 
-To learn more about Next.js, take a look at the following resources:
+Zova is an ongoing project. Some parts of the application may still be under development and improvements will continue as the project evolves.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Feedback
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+If you have any suggestions or feedback, feel free to open an issue in the repository.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with Next.js and React.
