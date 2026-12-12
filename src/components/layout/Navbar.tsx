@@ -48,7 +48,6 @@ export default function Navbar() {
 
   const { data } = useSelector((state: AppState) => state.wishListReducer);
   console.log();
-  
 
   useEffect(() => {
     function onClickOutside(e: MouseEvent) {
@@ -161,7 +160,7 @@ export default function Navbar() {
                           await deleteToken();
                           dispatch(logOut());
                           dispatch(logOutCart());
-                          dispatch(clearWish())
+                          dispatch(clearWish());
                         }}
                         className="text-gray-700 text-sm font-medium group-hover:text-violet-500 transition-colors duration-200"
                       >
@@ -391,6 +390,7 @@ export default function Navbar() {
                           dispatch(logOut());
                           dispatch(logOutCart());
                           dispatch(clearWish());
+                          route.push("/signin");
                         }}
                         className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-red-600 hover:bg-red-50 transition-colors cursor-pointer"
                       >

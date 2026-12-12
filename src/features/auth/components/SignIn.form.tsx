@@ -60,6 +60,7 @@ export default function SignInform() {
       dispatch(
         authStatus({ isAuthenticated: true, userData: response.data.user }),
       );
+      window.localStorage.setItem("userData", JSON.stringify(response.data.user));
       if (cartResponse.status === "success") {
         dispatch(cartStatus(cartResponse));
       }
@@ -128,7 +129,7 @@ export default function SignInform() {
                   Password
                 </label>
                 <Link
-                  href={"/reset-password"}
+                  href={"/forget-password"}
                   className="text-violet-500 text-sm font-semibold"
                 >
                   forget password ?
@@ -167,7 +168,7 @@ export default function SignInform() {
                   <IconLoader2 className="animate-spin text-white" />
                 ) : (
                   <>
-                    <span>Create Account</span>
+                    <span>Sign in</span>
                     <IconArrowRight />
                   </>
                 )}

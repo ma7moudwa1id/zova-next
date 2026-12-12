@@ -1,9 +1,8 @@
-import { cateory, getAllCategories } from "../services/services";
+import { getAllCategories } from "../services/services";
 import CategoryCard from "./CategoryCard";
-
 export default async function Categories() {
   const allCategories = await getAllCategories();
-  
+
   return (
     <>
       <section className="py-10 px-4">
@@ -14,8 +13,8 @@ export default async function Categories() {
             </h3>
 
             <div className="all-categories mt-10 grid gap-4 grid-cols-2 md:grid-cols-3 xl:grid-cols-5">
-              {allCategories.data.map((category) => (
-                <CategoryCard key={category._id} category={category} />
+              {allCategories.data.map((category,index) => (
+                <CategoryCard key={category._id} category={category} index={index} />
               ))}
             </div>
           </div>

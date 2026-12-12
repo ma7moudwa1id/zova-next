@@ -1,7 +1,12 @@
 import BrandsScreen from "@/features/brands/screens/BrandsScreen";
 import CategoriesScreen from "@/features/categories/screens/Categories.Screen";
 import { IconCategory } from "@tabler/icons-react";
-
+import { Metadata } from "next";
+export const metadata: Metadata = {
+  title: "Shop by Brands | Zova Store",
+  description:
+    "Explore your favorite brands at Zova Store. Discover a wide selection of trusted brands, browse their latest products, and find the perfect items to match your style and needs.",
+};
 export default function BrandsPage() {
   return (
     <>

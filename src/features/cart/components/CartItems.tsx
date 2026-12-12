@@ -158,10 +158,19 @@ export default function CartItems({ cartInfo }: { cartInfo: cartInitialType }) {
             <CartItem key={item._id} cartItemInfo={item} />
           ))
         ) : (
-          <div className="flex items-center justify-center min-h-50">
-            <div className="flex flex-col gap-2 items-center text-2xl font-medium">
-              <IconBox size={50} className="text-violet-500" />
-              Cart Is Empty
+          <div className="flex min-h-64 flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-gray-200 bg-gray-50/50 px-4 text-center">
+            <div className="flex size-16 items-center justify-center rounded-full bg-violet-100 text-violet-600">
+              <IconShoppingCart size={32} stroke={1.7} />
+            </div>
+
+            <div className="space-y-1">
+              <h3 className="text-lg font-semibold text-gray-800">
+                Cart is Empty
+              </h3>
+              <p className="max-w-sm text-sm text-gray-500">
+                You haven't placed any products yet. Start shopping and your
+                products will appear here.
+              </p>
             </div>
           </div>
         )}
@@ -176,7 +185,7 @@ export default function CartItems({ cartInfo }: { cartInfo: cartInitialType }) {
           <IconArrowLeft size={18} /> Continue Shopping
         </Link>
         <button
-          onClick={ () =>  handleClearCart()}
+          onClick={() => handleClearCart()}
           className="flex items-center gap-1.5 text-sm font-medium text-violet-600 hover:text-violet-700"
         >
           <IconTrash size={16} /> Clear Cart

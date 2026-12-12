@@ -59,9 +59,9 @@ export default function Footer() {
             <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
                 <h3 className="text-lg font-semibold">Account</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
-                    <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">MyAccount</Link></li>
+                    <li><Link href={"/profile"} className="hover:text-violet-400 transition-colors duration-200">MyAccount</Link></li>
                     <li><Link href={"/orders"} className="hover:text-violet-400 transition-colors duration-200">Order History</Link></li>
-                    <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">Whislist</Link></li>
+                    <li><Link href={"/wishlist"} className="hover:text-violet-400 transition-colors duration-200">Whislist</Link></li>
                     <li><Link href={"/cart"} className="hover:text-violet-400 transition-colors duration-200">Shopping Cart</Link></li>
                     <li><Link href={"/sigin"} className="hover:text-violet-400 transition-colors duration-200">Sign In</Link></li>
                     <li><Link href={"signup"} className="hover:text-violet-400 transition-colors duration-200">Create Account</Link></li>
@@ -72,7 +72,7 @@ export default function Footer() {
             <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
                 <h3 className="text-lg font-semibold">Support</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
-                    <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">Contact Us</Link></li>
+                    <li><Link href={"/contact-us"} className="hover:text-violet-400 transition-colors duration-200">Contact Us</Link></li>
                     <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">Help Center</Link></li>
                     <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">Shipping Info</Link></li>
                     <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">Returns & Refunds</Link></li>

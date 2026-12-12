@@ -15,6 +15,7 @@ import { cartActions } from "../slices/CartSlice";
 import { useDispatch } from "react-redux";
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 export default function CartItem({
   cartItemInfo,
@@ -147,7 +148,6 @@ export default function CartItem({
   }
 
   async function handleUpdateCart(id: string, newQuantity: number) {
-
     if (quantityCounter <= quantity) {
       setIsAdding(true);
       const response = await updateCart(id, newQuantity);
@@ -175,7 +175,9 @@ export default function CartItem({
           href={`/products/${_id}`}
           className="size-20 sm:size-24 shrink-0 overflow-hidden rounded-lg border border-gray-100 bg-gray-50 p-1.5"
         >
-          <img
+          <Image
+            height={100}
+            width={100}
             src={imageCover}
             alt="Woman Shawl"
             className="size-full object-contain mix-blend-multiply"

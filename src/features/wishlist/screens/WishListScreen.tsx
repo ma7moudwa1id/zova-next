@@ -9,16 +9,20 @@ export default function WishListScreen() {
   const [Changed, setChanged] = useState(false);
   const [data, setData] = useState<wishListApiResponse | null>(null);
   const [status, setStatus] = useState<string>("");
+  const [isLoading,setisLoading]=useState(false)
 
   useEffect(() => {
     async function get() {
+      setisLoading(true)
       const wishresponse = await getWishList();
       if (wishresponse.status === "fail") {
         setData(wishresponse.data);
         setStatus(wishresponse.status);
+        setisLoading(false)
       }
       setData(wishresponse.data);
       setStatus(wishresponse.status);
+      setisLoading(false)
     }
     get();
   }, [Changed]);
@@ -81,6 +85,7 @@ export default function WishListScreen() {
               wishStatus={status}
               Changed={Changed}
               setChanged={setChanged}
+              isLoading={isLoading}
             />
           </div>
         </div>

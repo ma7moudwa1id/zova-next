@@ -15,6 +15,7 @@ import {
 } from "@tabler/icons-react";
 import { useState } from "react";
 import { Order } from "../types/OrderTypes";
+import Image from "next/image";
 
 export default function OrderCard({ order }: { order: Order }) {
   const [isExpanded, setISExpanded] = useState(false);
@@ -81,7 +82,9 @@ export default function OrderCard({ order }: { order: Order }) {
       <div className="space-y-3 px-5 py-4">
         <div className="order-card flex gap-3">
           <div className="relative size-14 shrink-0 rounded-xl border border-violet-100 bg-violet-50 p-1">
-            <img
+            <Image
+              width={100}
+              height={100}
               src={cartItems[0].product.imageCover}
               alt={cartItems[0].product.title}
               className="size-full object-contain mix-blend-multiply"

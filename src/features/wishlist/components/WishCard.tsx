@@ -18,6 +18,7 @@ import { AppState } from "@/app/store/store";
 import { wishListActions } from "../slice/WishListSlice";
 import { Dispatch } from "@reduxjs/toolkit";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function WishCard({
   wishInfo,
@@ -77,8 +78,13 @@ export default function WishCard({
     <div className="group grid grid-cols-1 gap-4 px-4 py-4 border-b border-violet-950/5 md:grid-cols-12 md:items-center md:gap-0 md:px-0">
       {/* Product */}
       <div className="flex min-w-0 items-center gap-3 md:col-span-5 2xl:col-span-6">
-        <Link href={`/products/${_id}`} className="size-20 shrink-0 overflow-hidden bg-gray-50">
-          <img
+        <Link
+          href={`/products/${_id}`}
+          className="size-20 shrink-0 overflow-hidden bg-gray-50"
+        >
+          <Image
+            width={100}
+            height={100}
             src={imageCover}
             alt="Wireless Headphones"
             className="size-full object-contain p-3"

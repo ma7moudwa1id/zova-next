@@ -1,9 +1,9 @@
 "use client";
-import { AppStore, createStore, PreloadedState } from "@/app/store/store";
+import { AppState, AppStore, createStore, PreloadedState } from "@/app/store/store";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { ReactNode, useRef } from "react";
-import { Provider } from "react-redux";
+import { Provider, useSelector } from "react-redux";
 import { Toaster } from "sonner";
 
 export default function Providers({

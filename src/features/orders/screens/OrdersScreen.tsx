@@ -15,19 +15,23 @@ export default function OrdersScreen() {
   const dispatch = useDispatch();
 
   const [allOrders, setAllOrders] = useState<null | Order[]>(null);
-
+  const [isloading, setIsloading] = useState(false);
   useEffect(() => {
     async function handleOrders() {
+      setIsloading(true);
       if (!userData?.id) {
         const response = await verifyToken();
         dispatch(authStatus(response));
+        setIsloading(false);
         return;
       }
       const ordersResponse = await getAllOrders(userData?.id);
       if (!ordersResponse.data) {
+        setIsloading(false);
         return;
       }
-      setAllOrders(ordersResponse.data);
+      setAllOrders(ordersResponse.data.reverse());
+      setIsloading(false);
     }
     handleOrders();
   }, [userData?.id]);
@@ -68,10 +72,10 @@ export default function OrdersScreen() {
           </div>
         </div>
 
-        <div className="">
+        <div>
           {/* Orders list */}
-          <div className="">
-            <AllOrders allOrders={allOrders} />
+          <div>
+            <AllOrders allOrders={allOrders} isloading={isloading} />
           </div>
         </div>
       </div>

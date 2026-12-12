@@ -21,8 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zova Store",
-  description: "Discover All Productus",
+  title: "Zova Store | Shop Quality Products Online",
+  description:
+    "Discover and shop a wide range of quality products at Zova Store. Explore the latest collections, find great deals, and enjoy a seamless online shopping experience.",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

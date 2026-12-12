@@ -4,19 +4,23 @@ import { ProductResponse } from "../types/types";
 
 export type getAllProductsReturn = {
   data: ProductResponse[];
+  pages?: number;
   error?: any;
 };
 
-export async function getAllProducts(): Promise<getAllProductsReturn> {
+export async function getAllProducts(
+  limit?: number,
+  page?: number,
+): Promise<getAllProductsReturn> {
   try {
     const options: AxiosRequestConfig = {
-      url: "/products",
+      url: `/products?limit=${limit}&page=${page}`,
       method: "GET",
     };
 
     const { data } = await apiClient.request(options);
 
-    return { data: data.data };
+    return { data: data.data, pages: data.metadata.numberOfPages };
   } catch (error) {
     return {
       data: [],

@@ -1,4 +1,4 @@
-import { createSlice } from "@reduxjs/toolkit";
+import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 
 export type UserData = {
   name: string;
@@ -22,15 +22,12 @@ const authSlice = createSlice({
   name: "authSlice",
   initialState,
   reducers: {
-    authStatus: (
-      state,
-      action: {
-        type: string;
-        payload: InitialStateType;
-      },
-    ) => {
+    authStatus: (state, action: PayloadAction<InitialStateType>) => {
       state.isAuthenticated = action.payload.isAuthenticated;
-      state.userData = action.payload.userData;
+      state.userData = {
+        ...action.payload.userData,
+        ...(state.userData ?? {}),
+      } as UserData;
     },
     logOut: (state) => {
       ((state.isAuthenticated = false), (state.userData = null));

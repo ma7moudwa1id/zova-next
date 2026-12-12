@@ -131,8 +131,8 @@ export default function CartSummery({
 
           {/* Checkout */}
           <Link
-            href="/checkout"
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-violet-600 py-3 text-sm font-semibold text-white shadow-md shadow-violet-200 transition-colors hover:bg-violet-700"
+            href={totalCartPrice === 0 ? "" : "/checkout"}
+            className={`flex w-full items-center justify-center gap-2 rounded-xl ${totalCartPrice === 0 ? "bg-violet-950 text-white cursor-not-allowed opacity-50" : "bg-violet-600 text-white"} py-3 text-sm font-semibold  shadow-md shadow-violet-200 transition-colors hover:bg-violet-700`}
           >
             <IconLock size={15} />
             Secure Checkout

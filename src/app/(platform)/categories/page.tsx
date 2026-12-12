@@ -1,5 +1,12 @@
 import CategoriesScreen from "@/features/categories/screens/Categories.Screen";
 import { IconCategory } from "@tabler/icons-react";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Shop by Categories | Zova Store",
+  description:
+    "Explore a wide range of product categories at Zova Store. Browse our collections, discover products you love, and easily find exactly what you're looking for.",
+};
 
 export default function CategoriesPage() {
   return (
