@@ -1,4 +1,6 @@
-# Zova — E-commerce Store
+<img width="2720" height="1530" alt="Creating_e-commerce_project_show…_34bfe02a" src="https://github.com/user-attachments/assets/7b1f508d-4462-49c7-b771-42e25ed7a207" /># Zova — E-commerce Store
+
+![Uploading Creating_e-commerce_project_show…_34bfe02a.jpg…]()
 
 Zova is an e-commerce web application built with Next.js. It brings together products from different categories in one place, with a clean shopping interface that makes browsing and exploring products straightforward.
 
