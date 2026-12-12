@@ -5,19 +5,24 @@ import {
   IconStarFilled,
   IconTruckDelivery,
 } from "@tabler/icons-react";
+import Image from "next/image";
 import authbg from "../../../assets/images/auth.png";
 export default function SignInImage() {
   return (
     <>
-      <div
-        className="hidden xl:block w-[40%] relative"
-        style={{
-          backgroundImage: `linear-gradient(to top , #000000cc,#0000001b),url("${authbg.src}")`,
-          backgroundPosition: "center",
-          backgroundSize: "cover",
-        }}
-      >
-        <div className="p-10 absolute bottom-0 right-0 left-0 text-white space-y-4">
+      <div className="relative hidden w-[40%] xl:block">
+        <Image
+          src={authbg}
+          alt=""
+          fill
+          sizes="40vw"
+          className="object-cover"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-linear-to-t from-black/80 to-black/10"
+        />
+        <div className="absolute bottom-0 right-0 left-0 z-10 space-y-4 p-10 text-white">
           <h3 className="text-3xl font-bold capitalize">
             Every allthing you need, all in one place
           </h3>

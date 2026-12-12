@@ -23,6 +23,7 @@ export default function BrandCard({ brand }: { brand: brand }) {
               width={100}
               src={`${image}`}
               alt={name}
+              sizes="(min-width: 1280px) 220px, (min-width: 768px) 30vw, 45vw"
               className="size-full object-contain"
             />
           </div>

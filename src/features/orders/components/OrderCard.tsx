@@ -87,6 +87,7 @@ export default function OrderCard({ order }: { order: Order }) {
               height={100}
               src={cartItems[0].product.imageCover}
               alt={cartItems[0].product.title}
+              sizes="56px"
               className="size-full object-contain mix-blend-multiply"
             />
             {cartItems.length - 1 > 0 && (
@@ -177,9 +178,12 @@ export default function OrderCard({ order }: { order: Order }) {
                 {cartItems.map((item) => (
                   <div className="Card flex items-center gap-3 px-4 py-3 ">
                     <div className="size-12 shrink-0 overflow-hidden rounded-lg border border-violet-100 bg-violet-50 p-1">
-                      <img
+                      <Image
+                        width={48}
+                        height={48}
                         src={item.product.imageCover}
                         alt={item.product.title}
+                        sizes="48px"
                         className="size-full object-contain mix-blend-multiply"
                       />
                     </div>

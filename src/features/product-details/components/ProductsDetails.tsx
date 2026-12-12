@@ -247,8 +247,12 @@ export default function ProductDetails({ id }: { id: string }) {
             </ul>
           </div>
           <div className="product mt-6 grid grid-cols-1 gap-5 sm:mt-8 lg:mt-10 lg:grid-cols-12 lg:gap-8">
-            <div className="product-images h-fit lg:col-span-4 xl:sticky xl:top-10">
-              <ProductGallery imageCover={imageCover} productImages={images} />
+            <div className="product-images h-fit lg:col-span-4 md:sticky md:top-10">
+              <ProductGallery
+                imageCover={imageCover}
+                productImages={images}
+                alt={title}
+              />
             </div>
             <div className="product-details lg:col-span-8">
               <div className="inner rounded-xl border-2 border-gray-200 p-4 sm:p-6">

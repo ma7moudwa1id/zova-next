@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 export default function Banners() {
   return (
     <>
-      <section className="">
+      <section className="overflow-x-clip">
         <div className="container py-10 px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <motion.div
@@ -27,7 +27,7 @@ export default function Banners() {
                   <p className="text-violet-50/80 font-medium">
                     Get up to 40% off on selected organic fruits
                   </p>
-                  <div className="flex gap-4 items-center">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                     <h3 className="text-3xl font-bold">40% OFF</h3>
                     <span className="font-semibold text-xs text-violet-50/80">
                       Use code:{" "}
@@ -65,7 +65,7 @@ export default function Banners() {
                   <p className="text-violet-50/80 font-medium">
                     Discover our latest collection of premium vegetables
                   </p>
-                  <div className="flex gap-4 items-center">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                     <h3 className="text-3xl font-bold">25% OFF</h3>
                     <span className="font-semibold text-xs text-violet-50/80">
                       Use code:

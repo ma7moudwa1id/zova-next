@@ -28,7 +28,8 @@ export default function Loading() {
           <Image
             src={logo}
             alt="Zova Store"
-            priority
+            sizes="112px"
+            preload
             className="h-auto w-28 object-contain"
           />
         </div>

@@ -24,12 +24,13 @@ export default function CategoryCard({
           href={`/categories/${_id}`}
           className="card pb-2 md:p-4 flex flex-col items-center  gap-4 bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl hover:duration-500 hover:transition-all cursor-pointer"
         >
-          <div className="image w-40 h-40 rounded-xl overflow-hidden">
+          <div className="image aspect-square w-full max-w-28 overflow-hidden rounded-xl sm:max-w-32 md:max-w-40">
             <Image
               width={100}
               height={100}
               src={`${image}`}
               alt={name}
+              sizes="(min-width: 768px) 160px, (min-width: 640px) 128px, 35vw"
               className="size-full object-cover"
             />
           </div>

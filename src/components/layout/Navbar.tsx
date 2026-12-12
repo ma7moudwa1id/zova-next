@@ -204,9 +204,9 @@ export default function Navbar() {
         </div>
       </div>
 
-      <div className="px-4 sticky top-0 right-0 left-0 h-17 bg-white shadow z-50">
+      <div className="px-2 sticky top-0 right-0 left-0 h-17 bg-white shadow z-50">
         <div className="container py-4  h-full flex justify-between">
-          <div className="h-full flex gap-12 items-center">
+          <div className="h-full flex gap-0 sm:gap-6 xl:gap-12 items-center">
             <div className="logo h-full w-27">
               <Image
                 onClick={() => {
@@ -214,7 +214,9 @@ export default function Navbar() {
                 }}
                 src={logo}
                 alt="zova-store"
-                className="h-full cursor-pointer"
+                sizes="108px"
+                loading="eager"
+                className="h-full w-full cursor-pointer object-contain"
               />
             </div>
             <div className="search relative w-80 2xl:w-100 hidden xl:flex">
@@ -265,7 +267,7 @@ export default function Navbar() {
             </ul>
           </div>
 
-          <div className="h-full flex gap-6 items-center">
+          <div className="h-full flex gap-3 sm:gap-4 xl:gap-6 items-center">
             <div className="hidden xl:block">
               <div className="flex h-full items-center gap-2">
                 <div className="size-9 rounded-full bg-violet-200 flex justify-center items-center">
@@ -423,7 +425,7 @@ export default function Navbar() {
 
       {/* *mobile */}
       <div
-        className={`fixed inset-0 z-50 xl:hidden transition-opacity duration-300 ${
+        className={`fixed inset-0 z-50 overflow-hidden xl:hidden transition-opacity duration-300 ${
           menu
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none"
@@ -437,13 +439,18 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         <div
-          className={`absolute overflow-y-auto scrollbar-none top-0 right-0 bottom-0 w-80 bg-violet-50 p-4 ${menu ? "translate-x-0" : "translate-x-full"} transition-transform duration-300`}
+          className={`absolute overflow-y-auto scrollbar-none top-0 right-0 bottom-0 w-80 max-w-full bg-violet-50 p-4 ${menu ? "translate-x-0" : "translate-x-full"} transition-transform duration-300`}
         >
           <div className="flex flex-col gap-8 h-full">
             {/* Top */}
             <div className="top flex justify-between pb-4 border-b border-gray-200">
               <div className="logo w-25">
-                <Image src={logo} alt="logo" />
+                <Image
+                  src={logo}
+                  alt="logo"
+                  sizes="100px"
+                  className="h-auto w-full"
+                />
               </div>
 
               <button

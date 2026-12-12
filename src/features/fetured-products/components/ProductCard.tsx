@@ -47,8 +47,10 @@ export function handleRating(ratingsAverage: number): {
 
 export default function ProductCard({
   product,
+  eager = false,
 }: {
   product: ProductResponse;
+  eager?: boolean;
 }) {
   const {
     _id,
@@ -112,6 +114,8 @@ export default function ProductCard({
               width={100}
               src={imageCover}
               alt={title}
+              sizes="(min-width: 1536px) 230px, (min-width: 1280px) 290px, (min-width: 1024px) 32vw, (min-width: 640px) 48vw, calc(100vw - 32px)"
+              loading={eager ? "eager" : "lazy"}
               className="size-full object-contain"
             />
             <div className="overlay absolute inset-0">

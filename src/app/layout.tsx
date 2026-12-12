@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Exo } from "next/font/google";
 import "./globals.css";
 import Providers from "@/components/provides/provides";
 import Navbar from "@/components/layout/Navbar";
@@ -10,14 +10,10 @@ import { getCartItems } from "@/features/cart/services/Cart.Actions";
 import { cartInitialType } from "@/features/cart/slices/CartSlice";
 import { wishListInital } from "@/features/wishlist/slice/WishListSlice";
 import { getWishList } from "@/features/wishlist/services/WishList.Actions";
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const ExoFont = Exo({
+  variable: "--font-exo",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export const metadata: Metadata = {
@@ -55,10 +51,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   }
 
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${ExoFont.className} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <Providers
           preloaded={{

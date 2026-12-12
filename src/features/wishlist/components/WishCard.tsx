@@ -87,6 +87,7 @@ export default function WishCard({
             height={100}
             src={imageCover}
             alt="Wireless Headphones"
+            sizes="80px"
             className="size-full object-contain p-3"
           />
         </Link>

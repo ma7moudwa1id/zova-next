@@ -180,6 +180,7 @@ export default function CartItem({
             width={100}
             src={imageCover}
             alt="Woman Shawl"
+            sizes="(min-width: 640px) 96px, 80px"
             className="size-full object-contain mix-blend-multiply"
           />
         </Link>

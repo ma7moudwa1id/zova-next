@@ -1,15 +1,16 @@
 import { IconBrandFacebookFilled, IconBrandInstagram, IconBrandInstagramFilled, IconBrandTwitterFilled, IconBrandYoutubeFilled, IconCalendarFilled, IconCreditCard, IconMailFilled, IconMapPinFilled, IconPhoneFilled } from "@tabler/icons-react";
 import logo from "../../assets/images/logo.png";
 import Link from "next/link";
+import Image from "next/image";
 export default function Footer() {
   return (
     <>
-      <section className="py-10 px-4 bg-violet-950 text-white">
+      <section className="py-10 px-2 *:wrap-break-word bg-violet-950 text-white">
         <div className="container">
-          <div className="grid grid-cols-12 gap-8">
-            <div className="site-info space-y-8 col-span-full xl:col-span-4">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-12">
+            <div className="site-info col-span-full space-y-8 md:col-span-2 xl:col-span-4">
               <div className="logo bg-white p-2 rounded-xl w-32">
-                <img src={logo.src} alt="logo" />
+                <Image src={logo} alt="Zova Store" sizes="112px" />
               </div>
               <div className="description">
                 <p className="text-sm text-gray-300/80">
@@ -43,7 +44,7 @@ export default function Footer() {
             </div>
 
             {/* *shop */}
-            <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
+            <div className="col-span-full space-y-8 md:col-span-1 xl:col-span-2">
                 <h3 className="text-lg font-semibold">Shop</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
                     <li><Link href={"/"} className="hover:text-violet-400 transition-colors duration-200">All Products</Link></li>
@@ -56,7 +57,7 @@ export default function Footer() {
             </div>
 
             {/* *Account */}
-            <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
+            <div className="col-span-full space-y-8 md:col-span-1 xl:col-span-2">
                 <h3 className="text-lg font-semibold">Account</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
                     <li><Link href={"/profile"} className="hover:text-violet-400 transition-colors duration-200">MyAccount</Link></li>
@@ -69,7 +70,7 @@ export default function Footer() {
             </div>
 
             {/* *support */}
-            <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
+            <div className="col-span-full space-y-8 md:col-span-1 xl:col-span-2">
                 <h3 className="text-lg font-semibold">Support</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
                     <li><Link href={"/contact-us"} className="hover:text-violet-400 transition-colors duration-200">Contact Us</Link></li>
@@ -82,7 +83,7 @@ export default function Footer() {
 
 
             {/* *legal */}
-            <div className="col-span-full md:col-span-6 xl:col-span-2 space-y-8">
+            <div className="col-span-full space-y-8 md:col-span-1 xl:col-span-2">
                 <h3 className="text-lg font-semibold">Legal</h3>
                 <ul className="space-y-4 text-gray-300/80 text-sm">
                     <li><Link href={"/privacy-policy"} className="hover:text-violet-400 transition-colors duration-200">Privacy Policy</Link></li>

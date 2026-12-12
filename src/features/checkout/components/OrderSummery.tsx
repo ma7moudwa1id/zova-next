@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { AppState } from "@/app/store/store";
 import {
   IconTag,
@@ -48,9 +49,12 @@ export default function OrderSummery({
             {data.products.map((item) => (
               <div className="Card flex gap-3" key={item._id}>
                 <div className="size-14 shrink-0 overflow-hidden rounded-xl border border-violet-100 bg-violet-50 p-1">
-                  <img
+                  <Image
+                    width={56}
+                    height={56}
                     src={item.product.imageCover}
-                    alt="Headphones"
+                    alt={item.product.title}
+                    sizes="56px"
                     className="size-full object-contain mix-blend-multiply"
                   />
                 </div>

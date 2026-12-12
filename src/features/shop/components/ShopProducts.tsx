@@ -8,9 +8,13 @@ export default async function ShopProducts({
   data: ProductResponse[];
 }) {
   return (
-    <div className="all-products grid gap-6 md:grid-cols-4 xl:grid-cols-4 2xl:grid-cols-5">
-      {data.map((product) => (
-        <ProductCard key={product._id} product={product} />
+    <div className="all-products grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
+      {data.map((product, index) => (
+        <ProductCard
+          key={product._id}
+          product={product}
+          eager={index === 0}
+        />
       ))}
     </div>
   );
