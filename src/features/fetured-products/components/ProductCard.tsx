@@ -47,10 +47,8 @@ export function handleRating(ratingsAverage: number): {
 
 export default function ProductCard({
   product,
-  index,
 }: {
   product: ProductResponse;
-  index: number;
 }) {
   const {
     _id,

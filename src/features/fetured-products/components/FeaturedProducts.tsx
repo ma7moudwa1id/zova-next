@@ -12,8 +12,8 @@ export default async function FeaturedProducts() {
               featurd <span className="text-violet-500">products</span>
             </h3>
             <div className="all-products mt-10 grid gap-6 md:grid-cols-4 xl:grid-cols-4 2xl:grid-cols-5 ">
-              {allProducts.data.map((product,index) => (
-                <ProductCard key={product._id} product={product} index={index} />
+              {allProducts.data.map((product) => (
+                <ProductCard key={product._id} product={product} />
               ))}
             </div>
           </div>
